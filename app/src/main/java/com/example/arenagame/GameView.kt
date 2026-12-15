@@ -89,7 +89,7 @@ class GameView(context: Context) : SurfaceView(context), SurfaceHolder.Callback,
                 continue
             }
             try {
-                synchronized(lock) { draw(c) }
+                synchronized(lock) { renderFrame(c) }
             } finally {
                 holder.unlockCanvasAndPost(c)
             }
@@ -403,7 +403,7 @@ class GameView(context: Context) : SurfaceView(context), SurfaceHolder.Callback,
 
     // ------------------------------------------------------------ gambar
 
-    private fun draw(c: Canvas) {
+    private fun renderFrame(c: Canvas) {
         val w = width.toFloat()
         val h = height.toFloat()
         c.drawColor(Color.rgb(27, 42, 65))
