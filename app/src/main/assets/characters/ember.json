@@ -1,0 +1,12 @@
+{
+  "id": "ember",
+  "name": "Ember",
+  "color": "#E8542C",
+  "maxHp": 1200,
+  "speed": 360,
+  "jumpPower": 900,
+  "width": 80,
+  "height": 140,
+  "basicAttack": "punch",
+  "skills": ["slam", "fireball", "dash"]
+}

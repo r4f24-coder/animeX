@@ -1,0 +1,12 @@
+{
+  "id": "kaze",
+  "name": "Kaze",
+  "color": "#3F8CFF",
+  "maxHp": 1000,
+  "speed": 430,
+  "jumpPower": 950,
+  "width": 70,
+  "height": 130,
+  "basicAttack": "punch",
+  "skills": ["slash", "throwing_knife", "dash"]
+}

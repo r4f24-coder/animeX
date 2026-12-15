@@ -1,0 +1,28 @@
+{
+  "punch": {
+    "name": "Pukulan", "type": "melee",
+    "damage": 35, "cooldown": 0.35, "range": 70, "duration": 0.15, "knockback": 20
+  },
+  "slash": {
+    "name": "Tebasan", "type": "melee",
+    "damage": 110, "cooldown": 2.5, "range": 150, "duration": 0.3, "knockback": 60
+  },
+  "slam": {
+    "name": "Hantaman", "type": "melee",
+    "damage": 160, "cooldown": 4, "range": 180, "duration": 0.35, "knockback": 90
+  },
+  "throwing_knife": {
+    "name": "Pisau Lempar", "type": "projectile",
+    "damage": 60, "cooldown": 1.2, "speed": 1000, "lifetime": 1.2, "size": 12,
+    "color": "#D0D0D0", "knockback": 15
+  },
+  "fireball": {
+    "name": "Bola Api", "type": "projectile",
+    "damage": 120, "cooldown": 3, "speed": 700, "lifetime": 1.6, "size": 26,
+    "color": "#FF7A1A", "knockback": 50
+  },
+  "dash": {
+    "name": "Terjang", "type": "dash",
+    "damage": 90, "cooldown": 4, "distance": 380, "duration": 0.22, "knockback": 70
+  }
+}

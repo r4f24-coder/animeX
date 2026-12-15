@@ -1,0 +1,10 @@
+{
+  "joystick": { "x": 0.13, "y": 0.74, "radius": 0.17 },
+  "buttons": [
+    { "id": "attack", "x": 0.90, "y": 0.76, "radius": 0.095, "label": "A",  "action": "attack" },
+    { "id": "jump",   "x": 0.80, "y": 0.90, "radius": 0.07,  "label": "^",  "action": "jump" },
+    { "id": "skill1", "x": 0.90, "y": 0.50, "radius": 0.07,  "label": "1",  "action": "skill:0" },
+    { "id": "skill2", "x": 0.79, "y": 0.60, "radius": 0.07,  "label": "2",  "action": "skill:1" },
+    { "id": "skill3", "x": 0.72, "y": 0.75, "radius": 0.07,  "label": "3",  "action": "skill:2" }
+  ]
+}
